@@ -1,0 +1,31 @@
+SPHÄREN – Vom Kern ins All
+==========================
+
+Inhalt dieses Ordners
+---------------------
+index.html             die App
+manifest.webmanifest   Name und Icon für die Installation als App
+sw.js                  sorgt dafür, dass die App auch offline läuft
+icons/                 App-Icons (180, 192, 512, 1024 Pixel und SVG)
+
+Auf GitHub Pages veröffentlichen
+--------------------------------
+1. Auf github.com ein neues Repository anlegen, Name: Sphaeren
+   (ohne Umlaut, damit die Adresse überall funktioniert), Sichtbarkeit: Public.
+2. „Add file“ > „Upload files“ und den INHALT dieses Ordners hochladen
+   (index.html, manifest.webmanifest, sw.js, LIESMICH.txt und den Ordner icons).
+   Wichtig: index.html muss direkt im Repository liegen, nicht in einem Unterordner.
+3. Settings > Pages > Source: „Deploy from a branch“, Branch: main, Ordner: / (root) > Save.
+4. Nach ein bis zwei Minuten ist die App erreichbar unter:
+   https://andreasweith.github.io/Sphaeren/
+
+Als App auf iPad oder iPhone installieren
+-----------------------------------------
+Adresse in Safari öffnen > Teilen-Symbol > „Zum Home-Bildschirm“.
+Name und Icon werden automatisch übernommen.
+
+Updates
+-------
+Neue index.html hochladen und in sw.js die Zeile
+const CACHE = 'sphaeren-v1';  auf v2, v3 … hochzählen.
+Dann holen sich installierte Geräte beim nächsten Start mit Internet die neue Version.
